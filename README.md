@@ -1,0 +1,2 @@
+# Clase_Encapsulamiento_Valeria_Vasquez
+ejercicio en clase
